@@ -1,0 +1,25 @@
+# Credentials — contains the lamp's local_key, never commit
+lamp.json
+
+# Generated TLS material from the MITM experiment
+server.crt
+server.key
+openssl.cnf
+
+# MITM/scan artifacts
+captures/
+emax_dump/
+snapshot.json
+pair.log
+port_scan.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
